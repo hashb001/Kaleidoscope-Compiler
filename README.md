@@ -8,7 +8,7 @@ Reference: https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
 ## Progress
 
 - [x] Chapter 1: Lexer
-- [ ] Chapter 2: Parser and AST
+- [x] Chapter 2: Parser and AST
 - [ ] Chapter 3: LLVM IR codegen
 - [ ] Chapter 4: JIT and optimizer
 - [ ] Chapter 5: Control flow
